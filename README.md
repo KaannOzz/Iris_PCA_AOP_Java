@@ -76,8 +76,7 @@ iris-pca-aop-java/
 
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/iris-pca-aop-java.git](https://github.com/KULLANICI_ADIN/iris-pca-aop-java.git)
-   cd iris-pca-aop-java
+   git clone [https://github.com/KaannOzz/Iris_PCA_AOP_Java.git](https://github.com/KaannOzz/Iris_PCA_AOP_Java.git)
    ```
 
 2. Projeyi derleyin ve çalıştırın:

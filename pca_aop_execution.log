@@ -1,0 +1,27 @@
+2026-12-01 19:47:08 | INFO  | c.odev.pcaaop.Main | === JAVA İRİS PCA & SPRING AOP İZLEME SÜRECİ BAŞLATILDI ===
+2026-12-01 19:47:08 | INFO  | c.o.p.a.MonitoringAspect | [GİRİŞ] 'loadDataset' metodu çağrıldı.
+2026-12-01 19:47:08 | INFO  | c.o.p.a.MonitoringAspect | [DOĞRULAMA] 'loadDataset' girdi kontrolleri başarıyla geçti.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [ÇIKIŞ] 'loadDataset' metodu başarıyla tamamlandı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [PERFORMANS] 'loadDataset' -> Süre: 614,9700 ms | Bellek Kullanımı: 15990,88 KB | Durum: BAŞARILI
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [GİRİŞ] 'exploreDataset' metodu çağrıldı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [DOĞRULAMA] 'exploreDataset' girdi kontrolleri başarıyla geçti.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [ÇIKIŞ] 'exploreDataset' metodu başarıyla tamamlandı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [PERFORMANS] 'exploreDataset' -> Süre: 23,5212 ms | Bellek Kullanımı: 0,00 KB | Durum: BAŞARILI
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [GİRİŞ] 'preprocessData' metodu çağrıldı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [DOĞRULAMA] 'preprocessData' girdi kontrolleri başarıyla geçti.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [ÇIKIŞ] 'preprocessData' metodu başarıyla tamamlandı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [PERFORMANS] 'preprocessData' -> Süre: 0,5571 ms | Bellek Kullanımı: 0,00 KB | Durum: BAŞARILI
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [GİRİŞ] 'applyPca' metodu çağrıldı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [DOĞRULAMA] 'applyPca' girdi kontrolleri başarıyla geçti.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [ÇIKIŞ] 'applyPca' metodu başarıyla tamamlandı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [PERFORMANS] 'applyPca' -> Süre: 18,2320 ms | Bellek Kullanımı: 1466,13 KB | Durum: BAŞARILI
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [GİRİŞ] 'visualizeResults' metodu çağrıldı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [DOĞRULAMA] 'visualizeResults' girdi kontrolleri başarıyla geçti.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [ÇIKIŞ] 'visualizeResults' metodu başarıyla tamamlandı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [PERFORMANS] 'visualizeResults' -> Süre: 534,0369 ms | Bellek Kullanımı: 18404,58 KB | Durum: BAŞARILI
+2026-12-01 19:47:09 | INFO  | c.odev.pcaaop.Main | PCA görselleştirme dosyaları oluşturuldu: [iris_pca_dagilim.png, iris_pca_varyans.png]
+2026-12-01 19:47:09 | INFO  | c.odev.pcaaop.Main | --- AOP Hata Yakalama Mekanizması Test Ediliyor ---
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [GİRİŞ] 'preprocessData' metodu çağrıldı.
+2026-12-01 19:47:09 | INFO  | c.o.p.a.MonitoringAspect | [PERFORMANS] 'preprocessData' -> Süre: 0,4332 ms | Bellek Kullanımı: 0,00 KB | Durum: HATA
+2026-12-01 19:47:09 | INFO  | c.odev.pcaaop.Main | Bozuk veri AOP katmanı (@Before & @AfterThrowing) tarafından yakalandı; uygulama güvenli biçimde devam ediyor.
+2026-12-01 19:47:09 | INFO  | c.odev.pcaaop.Main | === SÜREÇ TAMAMLANDI ===
